@@ -6,6 +6,7 @@ right now. Every one is re-probed on each run and rejoins
 
 | Channel | Group | Candidates tried | Result |
 | --- | --- | --- | --- |
+| 360 | Xəbər – Türkiyə | 1 | 404 not found |
 | ARB | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | ARB Gunes | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Beyaz TV | Türkiyə – Ümumi | 0 | all known streams blocklisted |
@@ -15,6 +16,7 @@ right now. Every one is re-probed on each run and rejoins
 | DW Documentary | Sənədli | 0 | no candidate URLs |
 | Earth Touch TV | Sənədli | 0 | no candidate URLs |
 | Football | İdman | 0 | no candidate URLs |
+| GunAz TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Idman TV | Azərbaycan 🇦🇿; İdman | 0 | no candidate URLs |
 | ITV1 | İdman | 0 | no candidate URLs |
 | Kanal 35 | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
@@ -32,7 +34,6 @@ right now. Every one is re-probed on each run and rejoins
 | Sportdigital FUSSBALL | İdman | 0 | no candidate URLs |
 | Start TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | SuperTennis | İdman | 2 | 403 forbidden, 404 not found |
-| TRT 2 | Türkiyə – Ümumi | 1 | 403 forbidden |
 | TRT Spor | İdman | 1 | unreachable |
 | TV 8.5 | Türkiyə – Ümumi | 0 | no candidate URLs |
 | TVNET | Xəbər – Türkiyə | 1 | 404 not found |
