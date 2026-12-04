@@ -11,8 +11,7 @@ right now. Every one is re-probed on each run and rejoins
 | ARB Gunes | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Beyaz TV | Türkiyə – Ümumi | 0 | all known streams blocklisted |
 | Canal 11 | İdman | 0 | no candidate URLs |
-| Che! | · russia | 3 | unreachable |
-| DHA | Xəbər – Türkiyə | 1 | unreachable |
+| Che! | · russia | 3 | 403 forbidden, unreachable |
 | DW Documentary | Sənədli | 0 | no candidate URLs |
 | Earth Touch TV | Sənədli | 0 | no candidate URLs |
 | Football | İdman | 0 | no candidate URLs |
@@ -69,7 +68,7 @@ the group itself never change.
 | InTrouble | İdman | 35 | in play - covering a hidden member |
 | KTV Sport | İdman | 37 | in play - covering a hidden member |
 | Monster Jam | İdman | 40 | in play - covering a hidden member |
-| Nautical Channel | İdman | 41 | in play - covering a hidden member |
+| Nautical Channel | İdman | 42 | in play - covering a hidden member |
 | TGRT Belgesel | Sənədli | 1 | streamless - all known streams blocklisted |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
