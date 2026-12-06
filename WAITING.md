@@ -7,6 +7,7 @@ right now. Every one is re-probed on each run and rejoins
 | Channel | Group | Candidates tried | Result |
 | --- | --- | --- | --- |
 | 360 | Xəbər – Türkiyə | 1 | 404 not found |
+| A Haber | Xəbər – Türkiyə | 1 | server error |
 | ARB | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | ARB Gunes | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Beyaz TV | Türkiyə – Ümumi | 0 | all known streams blocklisted |
@@ -29,7 +30,6 @@ right now. Every one is re-probed on each run and rejoins
 | RTE2 | İdman | 0 | no candidate URLs |
 | RTP 2 | İdman | 1 | 404 not found |
 | RTSH Sport | İdman | 1 | unreachable |
-| ServusTV | İdman | 2 | 403 forbidden, 404 not found |
 | SIC | İdman | 1 | 403 forbidden |
 | Sportdigital FUSSBALL | İdman | 0 | no candidate URLs |
 | Start TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
@@ -70,7 +70,6 @@ the group itself never change.
 | InTrouble | İdman | 35 | in play - covering a hidden member |
 | KTV Sport | İdman | 37 | in play - covering a hidden member |
 | Monster Jam | İdman | 40 | in play - covering a hidden member |
-| Nautical Channel | İdman | 42 | in play - covering a hidden member |
 | TGRT Belgesel | Sənədli | 1 | streamless - all known streams blocklisted |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
@@ -84,7 +83,7 @@ the group itself never change.
 | WaterBear | Sənədli | 11 | ready - no seat needed this run |
 | Love The Planet | Sənədli | 12 | ready - no seat needed this run |
 | _+27 more_ | Sənədli | | _self-curated tail, not shown_ |
-| _+23 more_ | İdman | | _self-curated tail, not shown_ |
+| _+24 more_ | İdman | | _self-curated tail, not shown_ |
 
 ## Alternates found
 
