@@ -9,10 +9,10 @@ right now. Every one is re-probed on each run and rejoins
 | 360 | Xəbər – Türkiyə | 1 | 404 not found |
 | ARB | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | ARB Gunes | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
-| ATV | Türkiyə – Ümumi | 1 | unreachable |
 | Beyaz TV | Türkiyə – Ümumi | 0 | all known streams blocklisted |
 | Canal 11 | İdman | 0 | no candidate URLs |
-| Che! | · russia | 3 | 403 forbidden, unreachable |
+| Che! | · russia | 2 | unreachable |
+| DHA | Xəbər – Türkiyə | 1 | unreachable |
 | DW Documentary | Sənədli | 0 | no candidate URLs |
 | Earth Touch TV | Sənədli | 0 | no candidate URLs |
 | Football | İdman | 0 | no candidate URLs |
@@ -29,7 +29,7 @@ right now. Every one is re-probed on each run and rejoins
 | RTE2 | İdman | 0 | no candidate URLs |
 | RTP 2 | İdman | 1 | 404 not found |
 | RTSH Sport | İdman | 1 | unreachable |
-| ServusTV | İdman | 2 | 403 forbidden, unreachable |
+| ServusTV | İdman | 2 | 403 forbidden, 404 not found |
 | SIC | İdman | 1 | 403 forbidden |
 | Sportdigital FUSSBALL | İdman | 0 | no candidate URLs |
 | Start TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
@@ -54,22 +54,22 @@ the group itself never change.
 | Trace Sport Stars | İdman | 3 | in play - covering a hidden member |
 | FIFA+ | İdman | 4 | in play - covering a hidden member |
 | FIFA+ Women | İdman | 5 | in play - covering a hidden member |
-| Eurovision Sport | İdman | 6 | runner-alive, no Baku pass on record (never measured here) |
-| SKI TV | İdman | 7 | streamless - unreachable |
-| Sport | İdman | 8 | streamless - 403 forbidden |
-| Willow Sports | İdman | 9 | in play - covering a hidden member |
-| Pluto TV Sport | İdman | 10 | in play - covering a hidden member |
-| Golf Channel | İdman | 11 | streamless - 404 not found |
-| American Ninja Warrior | İdman | 12 | runner-alive, no Baku pass on record (never measured here) |
-| Fubo Sports Network | İdman | 17 | in play - covering a hidden member |
-| NBC Sports NOW | İdman | 19 | in play - covering a hidden member |
-| Golazo Network | İdman | 24 | in play - covering a hidden member |
-| Pluto TV Competition | İdman | 25 | in play - covering a hidden member |
-| REV'N Action | İdman | 26 | in play - covering a hidden member |
-| InTrouble | İdman | 35 | in play - covering a hidden member |
-| KTV Sport | İdman | 37 | in play - covering a hidden member |
-| Monster Jam | İdman | 40 | in play - covering a hidden member |
-| Nautical Channel | İdman | 42 | in play - covering a hidden member |
+| European Racing Channel | İdman | 6 | streamless - server error |
+| Eurovision Sport | İdman | 7 | runner-alive, no Baku pass on record (never measured here) |
+| SKI TV | İdman | 8 | streamless - unreachable |
+| Sport | İdman | 9 | streamless - 403 forbidden |
+| Willow Sports | İdman | 10 | in play - covering a hidden member |
+| Pluto TV Sport | İdman | 11 | in play - covering a hidden member |
+| Golf Channel | İdman | 12 | streamless - 404 not found |
+| Fubo Sports Network | İdman | 18 | in play - covering a hidden member |
+| NBC Sports NOW | İdman | 20 | in play - covering a hidden member |
+| Golazo Network | İdman | 25 | in play - covering a hidden member |
+| Pluto TV Competition | İdman | 26 | in play - covering a hidden member |
+| REV'N Action | İdman | 27 | in play - covering a hidden member |
+| InTrouble | İdman | 36 | in play - covering a hidden member |
+| KTV Sport | İdman | 38 | in play - covering a hidden member |
+| Monster Jam | İdman | 41 | in play - covering a hidden member |
+| Nautical Channel | İdman | 43 | in play - covering a hidden member |
 | TGRT Belgesel | Sənədli | 1 | streamless - all known streams blocklisted |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
