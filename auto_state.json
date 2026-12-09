@@ -1,4 +1,13 @@
 {
-  "incumbents": {},
-  "last_az_discovery": "2026-11-11"
+  "incumbents": {
+    "SesTV.az": {
+      "group": "Azərbaycan 🇦🇿",
+      "fails": 0
+    },
+    "ShowPlusTV.az": {
+      "group": "Azərbaycan 🇦🇿",
+      "fails": 0
+    }
+  },
+  "last_az_discovery": "2026-12-09"
 }
