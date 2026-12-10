@@ -9,10 +9,9 @@ right now. Every one is re-probed on each run and rejoins
 | 360 | Xəbər – Türkiyə | 1 | 404 not found |
 | ARB | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | ARB Gunes | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
-| Beyaz TV | Türkiyə – Ümumi | 0 | all known streams blocklisted |
+| ATV | Türkiyə – Ümumi | 1 | unreachable |
 | Canal 11 | İdman | 0 | no candidate URLs |
 | Che! | · russia | 2 | unreachable |
-| DHA | Xəbər – Türkiyə | 1 | unreachable |
 | DW Documentary | Sənədli | 0 | no candidate URLs |
 | Earth Touch TV | Sənədli | 0 | no candidate URLs |
 | Football | İdman | 0 | no candidate URLs |
@@ -29,11 +28,12 @@ right now. Every one is re-probed on each run and rejoins
 | RTE2 | İdman | 0 | no candidate URLs |
 | RTP 2 | İdman | 1 | 404 not found |
 | RTSH Sport | İdman | 1 | unreachable |
-| ServusTV | İdman | 2 | 403 forbidden, 404 not found |
+| ServusTV | İdman | 2 | 403 forbidden, http 441 |
 | SIC | İdman | 1 | 403 forbidden |
 | Sportdigital FUSSBALL | İdman | 0 | no candidate URLs |
 | Start TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | SuperTennis | İdman | 2 | 403 forbidden, 404 not found |
+| TRT 2 | Türkiyə – Ümumi | 1 | 403 forbidden |
 | TRT Spor | İdman | 1 | unreachable |
 | TV 8.5 | Türkiyə – Ümumi | 0 | no candidate URLs |
 | TVNET | Xəbər – Türkiyə | 1 | 404 not found |
@@ -54,7 +54,7 @@ the group itself never change.
 | Trace Sport Stars | İdman | 3 | in play - covering a hidden member |
 | FIFA+ | İdman | 4 | in play - covering a hidden member |
 | FIFA+ Women | İdman | 5 | in play - covering a hidden member |
-| European Racing Channel | İdman | 6 | streamless - server error |
+| European Racing Channel | İdman | 6 | streamless - unreachable |
 | Eurovision Sport | İdman | 7 | runner-alive, no Baku pass on record (never measured here) |
 | SKI TV | İdman | 8 | streamless - unreachable |
 | Sport | İdman | 9 | streamless - 403 forbidden |
