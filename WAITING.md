@@ -9,9 +9,9 @@ right now. Every one is re-probed on each run and rejoins
 | 360 | Xəbər – Türkiyə | 1 | 404 not found |
 | ARB | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | ARB Gunes | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
-| ATV | Türkiyə – Ümumi | 1 | unreachable |
 | Canal 11 | İdman | 0 | no candidate URLs |
 | Che! | · russia | 2 | unreachable |
+| DHA | Xəbər – Türkiyə | 1 | unreachable |
 | DW Documentary | Sənədli | 0 | no candidate URLs |
 | Earth Touch TV | Sənədli | 0 | no candidate URLs |
 | Football | İdman | 0 | no candidate URLs |
@@ -61,15 +61,15 @@ the group itself never change.
 | W-Sport | İdman | 10 | runner-alive, no Baku pass on record (never measured here) |
 | Willow Sports | İdman | 11 | in play - covering a hidden member |
 | Pluto TV Sport | İdman | 12 | in play - covering a hidden member |
-| Fubo Sports Network | İdman | 19 | in play - covering a hidden member |
-| NBC Sports NOW | İdman | 21 | in play - covering a hidden member |
-| Golazo Network | İdman | 25 | in play - covering a hidden member |
-| Pluto TV Competition | İdman | 26 | in play - covering a hidden member |
-| REV'N Action | İdman | 27 | in play - covering a hidden member |
-| InTrouble | İdman | 35 | in play - covering a hidden member |
-| KTV Sport | İdman | 37 | in play - covering a hidden member |
-| Monster Jam | İdman | 40 | in play - covering a hidden member |
-| Nautical Channel | İdman | 42 | in play - covering a hidden member |
+| Fight Network | İdman | 13 | in play - covering a hidden member |
+| Fubo Sports Network | İdman | 20 | in play - covering a hidden member |
+| NBC Sports NOW | İdman | 22 | in play - covering a hidden member |
+| Golazo Network | İdman | 26 | in play - covering a hidden member |
+| Pluto TV Competition | İdman | 27 | in play - covering a hidden member |
+| REV'N Action | İdman | 28 | in play - covering a hidden member |
+| InTrouble | İdman | 36 | in play - covering a hidden member |
+| KTV Sport | İdman | 38 | in play - covering a hidden member |
+| Monster Jam | İdman | 41 | in play - covering a hidden member |
 | TGRT Belgesel | Sənədli | 1 | streamless - all known streams blocklisted |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
@@ -100,5 +100,4 @@ in `generate_playlist.py`.
 
 | Channel | Group | Channel id |
 | --- | --- | --- |
-| Ses TV | Azərbaycan 🇦🇿 | `SesTV.az` |
 | Show Plus TV | Azərbaycan 🇦🇿 | `ShowPlusTV.az` |
