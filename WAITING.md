@@ -6,7 +6,6 @@ right now. Every one is re-probed on each run and rejoins
 
 | Channel | Group | Candidates tried | Result |
 | --- | --- | --- | --- |
-| 360 | Xəbər – Türkiyə | 1 | 404 not found |
 | ARB | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | ARB Gunes | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Canal 11 | İdman | 0 | no candidate URLs |
@@ -68,8 +67,8 @@ the group itself never change.
 | Pluto TV Competition | İdman | 27 | in play - covering a hidden member |
 | REV'N Action | İdman | 28 | in play - covering a hidden member |
 | InTrouble | İdman | 36 | in play - covering a hidden member |
+| Kozoom TV | İdman | 37 | in play - covering a hidden member |
 | KTV Sport | İdman | 38 | in play - covering a hidden member |
-| Monster Jam | İdman | 41 | in play - covering a hidden member |
 | TGRT Belgesel | Sənədli | 1 | streamless - all known streams blocklisted |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
