@@ -6,21 +6,25 @@ right now. Every one is re-probed on each run and rejoins
 
 | Channel | Group | Candidates tried | Result |
 | --- | --- | --- | --- |
+| A Haber | Xəbər – Türkiyə | 1 | unreachable |
+| A Spor | İdman | 1 | unreachable |
 | ARB | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | ARB Gunes | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
+| ATV | Türkiyə – Ümumi | 1 | unreachable |
 | Canal 11 | İdman | 0 | no candidate URLs |
 | Che! | · russia | 2 | unreachable |
-| DHA | Xəbər – Türkiyə | 1 | unreachable |
 | DW Documentary | Sənədli | 0 | no candidate URLs |
 | Earth Touch TV | Sənədli | 0 | no candidate URLs |
 | Football | İdman | 0 | no candidate URLs |
 | GunAz TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Idman TV | Azərbaycan 🇦🇿; İdman | 0 | no candidate URLs |
-| ITV1 | İdman | 0 | no candidate URLs |
 | Kanal 35 | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Medeniyyet TV | Azərbaycan 🇦🇿 | 1 | unreachable |
+| Minika Cocuk | Uşaq | 2 | unreachable |
+| Minika Go | Uşaq | 2 | unreachable |
 | MTRK Sport | İdman | 0 | no candidate URLs |
 | Naxcivan TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
+| NOWTV.tr | Türkiyə – Ümumi | 0 | no candidate URLs |
 | Plex Documentary | Sənədli | 0 | no candidate URLs |
 | Pluto TV Sports | İdman | 0 | no candidate URLs |
 | Rai Sport | İdman | 0 | no candidate URLs |
@@ -32,9 +36,9 @@ right now. Every one is re-probed on each run and rejoins
 | Sportdigital FUSSBALL | İdman | 0 | no candidate URLs |
 | Start TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | SuperTennis | İdman | 2 | 403 forbidden, 404 not found |
-| TRT Spor | İdman | 1 | unreachable |
+| TRT Spor | İdman | 2 | 403 forbidden, unreachable |
 | TV 8.5 | Türkiyə – Ümumi | 0 | no candidate URLs |
-| TVNET | Xəbər – Türkiyə | 1 | 404 not found |
+| TVNET | Xəbər – Türkiyə | 0 | no candidate URLs |
 | Wild Nature | Sənədli | 0 | no candidate URLs |
 | Zo'r TV | İdman | 0 | no candidate URLs |
 
@@ -68,7 +72,7 @@ the group itself never change.
 | InTrouble | İdman | 36 | in play - covering a hidden member |
 | Kozoom TV | İdman | 37 | in play - covering a hidden member |
 | KTV Sport | İdman | 38 | in play - covering a hidden member |
-| TGRT Belgesel | Sənədli | 1 | streamless - all known streams blocklisted |
+| TGRT Belgesel | Sənədli | 1 | streamless - no candidate URLs |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
 | Smithsonian Channel Selects | Sənədli | 4 | in play - covering a hidden member |
