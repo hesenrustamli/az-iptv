@@ -6,13 +6,11 @@ right now. Every one is re-probed on each run and rejoins
 
 | Channel | Group | Candidates tried | Result |
 | --- | --- | --- | --- |
-| A Haber | Xəbər – Türkiyə | 1 | unreachable |
-| A Spor | İdman | 1 | unreachable |
 | ARB | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | ARB Gunes | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
-| ATV | Türkiyə – Ümumi | 1 | unreachable |
 | Canal 11 | İdman | 0 | no candidate URLs |
 | Che! | · russia | 2 | unreachable |
+| DHA | Xəbər – Türkiyə | 1 | unreachable |
 | DW Documentary | Sənədli | 0 | no candidate URLs |
 | Earth Touch TV | Sənədli | 0 | no candidate URLs |
 | Football | İdman | 0 | no candidate URLs |
@@ -20,8 +18,6 @@ right now. Every one is re-probed on each run and rejoins
 | Idman TV | Azərbaycan 🇦🇿; İdman | 0 | no candidate URLs |
 | Kanal 35 | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Medeniyyet TV | Azərbaycan 🇦🇿 | 1 | unreachable |
-| Minika Cocuk | Uşaq | 2 | unreachable |
-| Minika Go | Uşaq | 2 | unreachable |
 | MTRK Sport | İdman | 0 | no candidate URLs |
 | Naxcivan TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | NOWTV.tr | Türkiyə – Ümumi | 0 | no candidate URLs |
@@ -35,7 +31,7 @@ right now. Every one is re-probed on each run and rejoins
 | SIC | İdman | 1 | 403 forbidden |
 | Sportdigital FUSSBALL | İdman | 0 | no candidate URLs |
 | Start TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
-| SuperTennis | İdman | 2 | 403 forbidden, 404 not found |
+| SuperTennis | İdman | 1 | 403 forbidden |
 | TRT Spor | İdman | 2 | 403 forbidden, unreachable |
 | TV 8.5 | Türkiyə – Ümumi | 0 | no candidate URLs |
 | TVNET | Xəbər – Türkiyə | 0 | no candidate URLs |
@@ -71,7 +67,6 @@ the group itself never change.
 | REV'N Action | İdman | 28 | in play - covering a hidden member |
 | InTrouble | İdman | 36 | in play - covering a hidden member |
 | Kozoom TV | İdman | 37 | in play - covering a hidden member |
-| KTV Sport | İdman | 38 | in play - covering a hidden member |
 | TGRT Belgesel | Sənədli | 1 | streamless - no candidate URLs |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
@@ -85,7 +80,7 @@ the group itself never change.
 | WaterBear | Sənədli | 11 | ready - no seat needed this run |
 | Love The Planet | Sənədli | 12 | ready - no seat needed this run |
 | _+27 more_ | Sənədli | | _self-curated tail, not shown_ |
-| _+23 more_ | İdman | | _self-curated tail, not shown_ |
+| _+24 more_ | İdman | | _self-curated tail, not shown_ |
 
 ## Alternates found
 
