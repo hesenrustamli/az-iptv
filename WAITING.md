@@ -31,7 +31,6 @@ right now. Every one is re-probed on each run and rejoins
 | Sportdigital FUSSBALL | İdman | 0 | no candidate URLs |
 | Start TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | SuperTennis | İdman | 1 | 403 forbidden |
-| TRT 2 | Türkiyə – Ümumi | 1 | 403 forbidden |
 | TRT Spor | İdman | 2 | 403 forbidden, unreachable |
 | TV 8.5 | Türkiyə – Ümumi | 0 | no candidate URLs |
 | TVNET | Xəbər – Türkiyə | 0 | no candidate URLs |
@@ -52,20 +51,20 @@ the group itself never change.
 | Trace Sport Stars | İdman | 3 | in play - covering a hidden member |
 | FIFA+ | İdman | 4 | in play - covering a hidden member |
 | FIFA+ Women | İdman | 5 | in play - covering a hidden member |
-| European Racing Channel | İdman | 6 | streamless - unreachable |
-| Eurovision Sport | İdman | 7 | runner-alive, no Baku pass on record (never measured here) |
-| SKI TV | İdman | 8 | streamless - unreachable |
-| Sport | İdman | 9 | streamless - 403 forbidden |
-| W-Sport | İdman | 10 | runner-alive, no Baku pass on record (never measured here) |
-| Willow Sports | İdman | 11 | in play - covering a hidden member |
-| Pluto TV Sport | İdman | 12 | in play - covering a hidden member |
-| Fight Network | İdman | 14 | in play - covering a hidden member |
-| Fubo Sports Network | İdman | 21 | in play - covering a hidden member |
-| NBC Sports NOW | İdman | 23 | in play - covering a hidden member |
-| Golazo Network | İdman | 27 | in play - covering a hidden member |
-| Pluto TV Competition | İdman | 28 | in play - covering a hidden member |
-| REV'N Action | İdman | 29 | in play - covering a hidden member |
-| InTrouble | İdman | 37 | in play - covering a hidden member |
+| Eurovision Sport | İdman | 6 | runner-alive, no Baku pass on record (never measured here) |
+| SKI TV | İdman | 7 | streamless - unreachable |
+| Sport | İdman | 8 | streamless - 403 forbidden |
+| W-Sport | İdman | 9 | runner-alive, no Baku pass on record (never measured here) |
+| Willow Sports | İdman | 10 | in play - covering a hidden member |
+| Pluto TV Sport | İdman | 11 | in play - covering a hidden member |
+| Big Ten Network | İdman | 12 | runner-alive, no Baku pass on record (never measured here) |
+| Fight Network | İdman | 13 | in play - covering a hidden member |
+| Fubo Sports Network | İdman | 20 | in play - covering a hidden member |
+| NBC Sports NOW | İdman | 22 | in play - covering a hidden member |
+| Golazo Network | İdman | 26 | in play - covering a hidden member |
+| Pluto TV Competition | İdman | 27 | in play - covering a hidden member |
+| REV'N Action | İdman | 28 | in play - covering a hidden member |
+| InTrouble | İdman | 32 | in play - covering a hidden member |
 | TGRT Belgesel | Sənədli | 1 | streamless - no candidate URLs |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
