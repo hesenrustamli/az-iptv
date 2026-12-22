@@ -58,7 +58,7 @@ the group itself never change.
 | W-Sport | İdman | 9 | runner-alive, no Baku pass on record (never measured here) |
 | Willow Sports | İdman | 10 | in play - covering a hidden member |
 | Pluto TV Sport | İdman | 11 | in play - covering a hidden member |
-| Big Ten Network | İdman | 12 | streamless - unreachable |
+| Big Ten Network | İdman | 12 | runner-alive, no Baku pass on record (never measured here) |
 | Fight Network | İdman | 13 | in play - covering a hidden member |
 | Fubo Sports Network | İdman | 21 | in play - covering a hidden member |
 | NBC Sports NOW | İdman | 23 | in play - covering a hidden member |
