@@ -9,7 +9,8 @@ right now. Every one is re-probed on each run and rejoins
 | ARB | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | ARB Gunes | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Canal 11 | İdman | 0 | no candidate URLs |
-| Che! | · russia | 2 | unreachable |
+| Che! | · russia | 1 | unreachable |
+| DHA | Xəbər – Türkiyə | 1 | unreachable |
 | DW Documentary | Sənədli | 0 | no candidate URLs |
 | Earth Touch TV | Sənədli | 0 | no candidate URLs |
 | Football | İdman | 0 | no candidate URLs |
@@ -54,16 +55,16 @@ the group itself never change.
 | Sport | İdman | 7 | streamless - 403 forbidden |
 | W-Sport | İdman | 8 | runner-alive, no Baku pass on record (never measured here) |
 | Big Ten Network | İdman | 9 | runner-alive, no Baku pass on record (never measured here) |
-| Golf Channel | İdman | 10 | streamless - 404 not found |
+| Golf Channel | İdman | 10 | runner-alive, no Baku pass on record (never measured here) |
 | Willow Sports | İdman | 11 | in play - covering a hidden member |
 | Pluto TV Sport | İdman | 12 | in play - covering a hidden member |
 | Fight Network | İdman | 14 | in play - covering a hidden member |
-| Fubo Sports Network | İdman | 22 | in play - covering a hidden member |
-| NBC Sports NOW | İdman | 25 | in play - covering a hidden member |
-| Tennis Channel | İdman | 27 | in play - covering a hidden member |
-| Golazo Network | İdman | 31 | in play - covering a hidden member |
-| Pluto TV Competition | İdman | 32 | in play - covering a hidden member |
-| REV'N Action | İdman | 33 | in play - covering a hidden member |
+| Fubo Sports Network | İdman | 24 | in play - covering a hidden member |
+| NBC Sports NOW | İdman | 27 | in play - covering a hidden member |
+| Tennis Channel | İdman | 29 | in play - covering a hidden member |
+| Golazo Network | İdman | 32 | in play - covering a hidden member |
+| Pluto TV Competition | İdman | 33 | in play - covering a hidden member |
+| REV'N Action | İdman | 34 | in play - covering a hidden member |
 | TGRT Belgesel | Sənədli | 1 | streamless - no candidate URLs |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
