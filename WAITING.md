@@ -19,9 +19,11 @@ right now. Every one is re-probed on each run and rejoins
 | Kanal 35 | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Medeniyyet TV | Azərbaycan 🇦🇿 | 1 | unreachable |
 | MTRK Sport | İdman | 0 | no candidate URLs |
+| MTV Biggest Pop | Musiqi | 4 | http 429 |
 | Naxcivan TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | NOWTV.tr | Türkiyə – Ümumi | 0 | no candidate URLs |
 | Plex Documentary | Sənədli | 0 | no candidate URLs |
+| Pluto TV Nature | Sənədli | 1 | http 429 |
 | Pluto TV Sports | İdman | 0 | no candidate URLs |
 | Rai Sport | İdman | 0 | no candidate URLs |
 | RTE2 | İdman | 0 | no candidate URLs |
@@ -59,15 +61,16 @@ the group itself never change.
 | Big Ten Network | İdman | 9 | runner-alive, no Baku pass on record (never measured here) |
 | Golf Channel | İdman | 10 | streamless - 404 not found |
 | Willow Sports | İdman | 11 | in play - covering a hidden member |
-| Pluto TV Sport | İdman | 12 | in play - covering a hidden member |
+| Pluto TV Sport | İdman | 12 | streamless - http 429 |
 | Fight Network | İdman | 14 | in play - covering a hidden member |
 | Fubo Sports Network | İdman | 21 | in play - covering a hidden member |
 | NBC Sports NOW | İdman | 24 | in play - covering a hidden member |
 | Tennis Channel | İdman | 26 | in play - covering a hidden member |
-| Pluto TV Competition | İdman | 29 | in play - covering a hidden member |
-| REV'N Action | İdman | 30 | in play - covering a hidden member |
-| InTrouble | İdman | 34 | in play - covering a hidden member |
-| Kozoom TV | İdman | 35 | in play - covering a hidden member |
+| REV'N Action | İdman | 31 | in play - covering a hidden member |
+| InTrouble | İdman | 35 | in play - covering a hidden member |
+| Kozoom TV | İdman | 36 | in play - covering a hidden member |
+| Monster Jam | İdman | 40 | in play - covering a hidden member |
+| Nautical Channel | İdman | 42 | in play - covering a hidden member |
 | TGRT Belgesel | Sənədli | 1 | streamless - no candidate URLs |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
@@ -76,12 +79,12 @@ the group itself never change.
 | Terra Mater WILD | Sənədli | 6 | streamless - unreachable |
 | CNA Originals | Sənədli | 7 | in play - covering a hidden member |
 | NHK World-Japan | Sənədli | 8 | in play - covering a hidden member |
-| WildEarth | Sənədli | 9 | ready - no seat needed this run |
+| WildEarth | Sənədli | 9 | in play - covering a hidden member |
 | RT Documentary | Sənədli | 10 | ready - no seat needed this run |
 | WaterBear | Sənədli | 11 | ready - no seat needed this run |
 | Love The Planet | Sənədli | 12 | ready - no seat needed this run |
 | _+27 more_ | Sənədli | | _self-curated tail, not shown_ |
-| _+24 more_ | İdman | | _self-curated tail, not shown_ |
+| _+23 more_ | İdman | | _self-curated tail, not shown_ |
 
 ## Alternates found
 
