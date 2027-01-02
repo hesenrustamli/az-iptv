@@ -19,10 +19,10 @@ right now. Every one is re-probed on each run and rejoins
 | Kanal 35 | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | Medeniyyet TV | Azərbaycan 🇦🇿 | 1 | unreachable |
 | MTRK Sport | İdman | 0 | no candidate URLs |
-| MTV Biggest Pop | Musiqi | 4 | http 429 |
 | Naxcivan TV | Azərbaycan 🇦🇿 | 0 | no candidate URLs |
 | NOWTV.tr | Türkiyə – Ümumi | 0 | no candidate URLs |
 | Plex Documentary | Sənədli | 0 | no candidate URLs |
+| Pluto TV Nature | Sənədli | 1 | http 429 |
 | Pluto TV Sports | İdman | 0 | no candidate URLs |
 | Rai Sport | İdman | 0 | no candidate URLs |
 | RTE2 | İdman | 0 | no candidate URLs |
@@ -73,7 +73,7 @@ the group itself never change.
 | TGRT Belgesel | Sənədli | 1 | streamless - no candidate URLs |
 | DMAX | Sənədli | 2 | streamless - no candidate URLs |
 | BBC Earth | Sənədli | 3 | in play - covering a hidden member |
-| Smithsonian Channel Selects | Sənədli | 4 | streamless - http 429 |
+| Smithsonian Channel Selects | Sənədli | 4 | in play - covering a hidden member |
 | Curiosity NOW | Sənədli | 5 | runner-alive, no Baku pass on record (never measured here) |
 | Terra Mater WILD | Sənədli | 6 | streamless - unreachable |
 | CNA Originals | Sənədli | 7 | in play - covering a hidden member |
